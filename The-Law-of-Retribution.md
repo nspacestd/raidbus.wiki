@@ -1,4 +1,4 @@
-### Venn’s Law of Retribution Quickstart Guide
+## Venn’s Law of Retribution Quickstart Guide
 
 Or how to stop worrying, and learn to love the raid
 
